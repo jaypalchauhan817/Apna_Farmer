@@ -1,0 +1,26 @@
+--index-url https://download.pytorch.org/whl/cpu
+torch==2.10.0
+torchvision==0.25.0
+torchaudio==2.10.0
+transformers
+accelerate
+bitsandbytes
+
+langchain
+
+sentence_transformers
+faiss-cpu
+
+datasets
+huggingface_hub
+tiktoken
+python-dotenv
+einops
+xformers
+
+faster-whisper
+soundfile
+google-trans-new
+gtts
+pyaudio
+keyboard
